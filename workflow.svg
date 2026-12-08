@@ -1,0 +1,60 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="border-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="50%" stop-color="#52FF00"/>
+      <stop offset="100%" stop-color="#14532D"/>
+      <animate attributeName="x1" values="-100%;100%" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="4" y="6" width="286" height="218" rx="10" fill="#060906" stroke="url(#border-pulse)" stroke-width="1.5"/>
+  <circle cx="24" cy="28" r="4" fill="#52FF00" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="33" fill="#FFFFFF" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700">[01] Python Core Practice</text>
+  <text x="20" y="62" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">Building muscle memory across</text>
+  <text x="20" y="79" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">control flow, loops, data structures,</text>
+  <text x="20" y="96" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">and practical system scripts.</text>
+  <text x="20" y="132" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Loops &amp; execution logic</text>
+  <text x="20" y="154" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Lists, tuples, sets &amp; dicts</text>
+  <text x="20" y="176" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ CLI &amp; local automation tools</text>
+
+  <!-- Card 2 -->
+  <rect x="307" y="6" width="286" height="218" rx="10" fill="#060906" stroke="url(#border-pulse)" stroke-width="1.5"/>
+  <circle cx="327" cy="28" r="4" fill="#52FF00" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="339" y="33" fill="#FFFFFF" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700">[02] Vibe Coding (Web &amp; Apps)</text>
+  <text x="323" y="62" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">Shipping functional web interfaces</text>
+  <text x="323" y="79" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">and mobile apps with clean structure</text>
+  <text x="323" y="96" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">and real database backing.</text>
+  <text x="323" y="132" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ HTML, CSS &amp; React Native</text>
+  <text x="323" y="154" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Supabase &amp; MySQL integration</text>
+  <text x="323" y="176" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Multi-role practical app builds</text>
+
+  <!-- Card 3 -->
+  <rect x="610" y="6" width="286" height="218" rx="10" fill="#060906" stroke="url(#border-pulse)" stroke-width="1.5"/>
+  <circle cx="630" cy="28" r="4" fill="#52FF00" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="642" y="33" fill="#FFFFFF" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700">[03] Cloud, DevOps &amp; AI Infra</text>
+  <text x="626" y="62" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">Class 11 student targeting B.Tech</text>
+  <text x="626" y="79" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">in CSE with long-term focus on</text>
+  <text x="626" y="96" fill="#A1A1AA" font-family="'Segoe UI', Sans-Serif" font-size="11.5">infrastructure engineering.</text>
+  <text x="626" y="132" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Cloud &amp; DevOps pipelines</text>
+  <text x="626" y="154" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ AI infrastructure architecture</text>
+  <text x="626" y="176" fill="#86EFAC" font-family="Consolas, monospace" font-size="11">▸ Data centers &amp; reliability</text>
+
+  <!-- Bottom Scanning Beam -->
+  <line x1="0" y1="224" x2="140" y2="224" stroke="#52FF00" stroke-width="2" filter="url(#glow)">
+    <animate attributeName="x1" from="-140" to="900" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="x2" from="0" to="1040" dur="3s" repeatCount="indefinite"/>
+  </line>
+</svg>
