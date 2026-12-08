@@ -1,0 +1,71 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Neon Glow Filter -->
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#107C10" stroke-width="0.6" stroke-opacity="0.25"/>
+    </pattern>
+
+    <!-- Wave Gradient -->
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050805" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#52FF00" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#050805" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Rocket Trail Gradient -->
+    <linearGradient id="trail-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52FF00" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#9EFF00" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure Black Background with Neon Border -->
+  <rect x="1" y="1" width="898" height="218" rx="12" fill="#050705" stroke="#22C55E" stroke-width="1.5" stroke-opacity="0.6"/>
+  <rect x="1" y="1" width="898" height="218" rx="12" fill="url(#grid)"/>
+
+  <!-- Animated Neon Lightning / Energy Wave -->
+  <path d="M -200 175 Q 150 135 450 175 T 1100 175" fill="none" stroke="url(#wave-grad)" stroke-width="2.5" filter="url(#neon-glow)">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite"
+      values="M -200 175 Q 150 135 450 175 T 1100 175;
+              M -200 175 Q 150 205 450 165 T 1100 175;
+              M -200 175 Q 150 135 450 175 T 1100 175" />
+  </path>
+
+  <!-- Flying Rocket / Data Pulse Animation -->
+  <g filter="url(#neon-glow)">
+    <g>
+      <!-- Rocket Exhaust Trail -->
+      <line x1="-80" y1="0" x2="0" y2="0" stroke="url(#trail-grad)" stroke-width="3" stroke-linecap="round"/>
+      <!-- Sleek Cyber Rocket Icon -->
+      <polygon points="18,0 0,-6 4,0 0,6" fill="#7CFF01"/>
+      <circle cx="6" cy="0" r="1.5" fill="#FFFFFF"/>
+      <animateMotion dur="5s" repeatCount="indefinite" path="M -60 55 Q 450 25 960 55" rotate="auto"/>
+    </g>
+  </g>
+
+  <!-- Secondary Fast Data Sparks -->
+  <circle cx="0" cy="195" r="2" fill="#52FF00" filter="url(#neon-glow)">
+    <animate attributeName="cx" from="-20" to="920" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="0" cy="25" r="1.5" fill="#22C55E" filter="url(#neon-glow)">
+    <animate attributeName="cx" from="920" to="-20" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Center Title & Subtitle -->
+  <text x="450" y="102" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="34" font-weight="700" letter-spacing="1.5">
+    arghya-code365 <tspan fill="#52FF00" filter="url(#neon-glow)">//</tspan> Arghya Mukherjee
+  </text>
+
+  <text x="450" y="136" text-anchor="middle" fill="#86EFAC" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2">
+    PYTHON PRACTICE • VIBE CODING • CLOUD &amp; AI INFRA
+  </text>
+</svg>
